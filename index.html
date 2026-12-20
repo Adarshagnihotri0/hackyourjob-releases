@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hack Your Job for Mac</title>
+  <meta name="description" content="A local job-application assistant for Naukri and Indeed. Runs on your Mac, keeps your data on your Mac.">
+  <meta property="og:title" content="Hack Your Job for Mac">
+  <meta property="og:description" content="A local job-application assistant for Naukri and Indeed. Runs on your Mac, keeps your data on your Mac.">
+  <meta property="og:image" content="/logo.png">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <style>
+    :root {
+      --bg: #0d0f14; --panel: #161a22; --line: #262c38;
+      --text: #eef1f6; --muted: #9aa4b5; --accent: #5b8cff; --accent-2: #7b5bff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7f8fb; --panel: #ffffff; --line: #e3e7ef; --text: #12151c; --muted: #5a6475; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+      background: var(--bg); color: var(--text);
+    }
+    main { max-width: 880px; margin: 0 auto; padding: 72px 24px 48px; }
+    .hero { text-align: center; }
+    .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 24px 0 12px; letter-spacing: -0.02em; }
+    .lede { color: var(--muted); font-size: 1.15rem; max-width: 600px; margin: 0 auto 32px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff;
+      font-weight: 600; text-decoration: none; font-size: 1.05rem;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .sub { color: var(--muted); font-size: .9rem; margin-top: 12px; }
+    .sub a { color: inherit; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 64px 0; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    h2 { font-size: 1.4rem; margin: 0 0 16px; }
+    ol { padding-left: 22px; } li { margin: 8px 0; }
+    code { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .9em; }
+    footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 64px; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img src="/logo.png" alt="Hack Your Job logo" width="112" height="112">
+      <h1>Hack Your Job</h1>
+      <p class="lede">A local job-application assistant for Naukri and Indeed. It runs a private control panel on your Mac, and your profile, resume and logins never leave it.</p>
+      <a class="btn" href="/download">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        Download for macOS
+      </a>
+      <p class="sub">Universal DMG for Apple silicon and Intel · macOS 11 or later · <a href="/releases">All releases</a></p>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h3>Guided profile</h3><p>A six-step setup turns your resume and verified facts into answers the assistant can reuse.</p></div>
+      <div class="card"><h3>You stay in control</h3><p>Runs only start when you press start, pause on unknown questions and CAPTCHAs, and stop on demand.</p></div>
+      <div class="card"><h3>Local and private</h3><p>The panel only listens on 127.0.0.1. Nothing is uploaded to a server.</p></div>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <ol>
+        <li>Open <code>HackYourJob.dmg</code> and drag <strong>Hack Your Job</strong> into <strong>Applications</strong>.</li>
+        <li>The first time, right-click the app and choose <strong>Open</strong>, then <strong>Open</strong> again. The app isn't notarized by Apple yet, so macOS asks once.</li>
+        <li>A Terminal window opens and sets things up (about a minute, needs internet the first time). Your browser then opens the control panel.</li>
+        <li>Install <a href="https://www.google.com/chrome/">Google Chrome</a> if you don't have it; the assistant drives Chrome for sign-ins and applications.</li>
+      </ol>
+      <p class="sub">Keep the Terminal window open while you use the panel. Your settings live in <code>~/Library/Application Support/HackYourJob</code> and survive app updates.</p>
+    </section>
+
+    <footer>
+      Built by Adarsh Agnihotri on top of the MIT-licensed Auto Job Applier project.
+    </footer>
+  </main>
+</body>
+</html>
