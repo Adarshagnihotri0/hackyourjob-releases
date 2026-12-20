@@ -2,6 +2,8 @@
 
 Downloads for **Hack Your Job**, a local job-application assistant for Naukri and Indeed.
 
+🌐 **Website: [hackyourjob.vercel.app](https://hackyourjob.vercel.app)**
+
 **[Download the latest DMG](https://github.com/Adarshagnihotri0/hackyourjob-releases/releases/latest/download/HackYourJob.dmg)** · [All releases](https://github.com/Adarshagnihotri0/hackyourjob-releases/releases)
 
 Universal build for Apple silicon and Intel, macOS 11 or later. No Python install needed.
