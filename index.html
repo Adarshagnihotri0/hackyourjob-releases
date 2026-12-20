@@ -70,7 +70,10 @@
       <h2>Install</h2>
       <ol>
         <li>Open <code>HackYourJob.dmg</code> and drag <strong>Hack Your Job</strong> into <strong>Applications</strong>.</li>
-        <li>The first time, right-click the app and choose <strong>Open</strong>, then <strong>Open</strong> again. The app isn't notarized by Apple yet, so macOS asks once.</li>
+        <li>Open the app. The first time, macOS says it <em>could not verify "Hack Your Job.app" is free of malware</em>, because the app isn't notarized by Apple yet. Click <strong>Done</strong>.</li>
+        <li>Open <strong>System Settings &rarr; Privacy &amp; Security</strong>, scroll down to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to the message about Hack Your Job. Confirm with <strong>Open Anyway</strong> and your password. You only do this once.
+          <br><span class="sub">Prefer Terminal? Run <code>xattr -dr com.apple.quarantine "/Applications/Hack Your Job.app"</code> and open the app again.</span></li>
+        <li>If macOS asks whether Hack Your Job may control <strong>Terminal</strong>, click <strong>Allow</strong>.</li>
         <li>A Terminal window opens and sets things up (about a minute, needs internet the first time). Your browser then opens the control panel.</li>
         <li>Install <a href="https://www.google.com/chrome/">Google Chrome</a> if you don't have it; the assistant drives Chrome for sign-ins and applications.</li>
       </ol>
